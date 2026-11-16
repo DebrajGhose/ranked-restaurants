@@ -50,7 +50,7 @@
     });
     if (!city._byType[activeType] || !city._byType[activeType].length) activeType = TYPES[0].key;
 
-    document.getElementById("title").textContent = "Best restaurants in " + city.name;
+    document.getElementById("title").textContent = "Restaurants of " + city.name + " ranked by public reviews";
     document.getElementById("asof").textContent = city.asOf ? "Ratings as of " + city.asOf : "";
     document.getElementById("description").textContent = city.description || "";
 

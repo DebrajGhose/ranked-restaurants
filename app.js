@@ -26,7 +26,7 @@
   var board = document.getElementById("board");
   var city;                       // current city object
   var activeType = "meal";        // default view: proper meals
-  var punishPrice = true;         // ON by default; off ranks on rating quality alone
+  var punishPrice = false;        // OFF by default (rating quality alone); on marks down overpriced places
 
   // Every restaurant carries two finished rankings: score/rank (price penalty applied)
   // and scoreNP/rankNP (penalty off). The toggle just picks which pair to show.
